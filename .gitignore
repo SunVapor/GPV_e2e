@@ -1,0 +1,10 @@
+data/filtered_blogs.json
+data/pvd_refined.json
+results/
+docs/
+report/
+__pycache__/
+CLAUDE.md
+*.pyc
+.env
+.DS_Store
